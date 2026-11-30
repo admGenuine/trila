@@ -23,7 +23,7 @@ a{color:inherit;text-decoration:none}a:hover{color:inherit}button{font:inherit;c
 .f input:focus,.f select:focus,.f textarea:focus{border-bottom-color:#fff}.f input::placeholder,.f textarea::placeholder{color:rgba(255,255,255,.45)}.f option{color:#000}
 .wa{transition:transform .3s}.wa:hover{transform:scale(1.08)}
 @media(max-width:900px){.strip{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr));height:auto!important;gap:40px 12px!important}.pj{flex:none!important;height:auto!important}.ph{height:260px!important}.cap{position:static!important;opacity:1!important;width:auto!important;margin-top:14px}.crn{display:none!important}}
-@media(max-width:900px){.hide-m{display:none!important}.g6{grid-template-columns:repeat(3,minmax(0,1fr))!important}.g4{grid-template-columns:repeat(2,minmax(0,1fr))!important}.g2{grid-template-columns:minmax(0,1fr)!important}.col-m{flex-direction:column!important;align-items:flex-start!important}.about{height:auto!important}.hero{height:720px!important}}
+@media(max-width:900px){.hide-m{display:none!important}.g6{grid-template-columns:repeat(3,minmax(0,1fr))!important}.g4{grid-template-columns:repeat(2,minmax(0,1fr))!important}.g2{grid-template-columns:minmax(0,1fr)!important}.col-m{flex-direction:column!important;align-items:flex-start!important}.about{height:auto!important}.hero{min-height:600px!important}}
 @media(max-width:560px){.strip,.g4{grid-template-columns:minmax(0,1fr)!important}.g6{grid-template-columns:repeat(2,minmax(0,1fr))!important}.ph{height:300px!important}}
 .pj{flex-grow:1;height:320px}.pj.on{flex-grow:4.6;height:440px}.pj img{filter:brightness(.7);transition:filter .7s}.pj.on img{filter:none}.pj .crn,.pj .cap{opacity:0}.pj.on .crn,.pj.on .cap{opacity:1}
 .ico{transition:transform .4s}.svc-btn[aria-expanded="true"] .ico{transform:rotate(45deg)}
@@ -36,7 +36,7 @@ a{color:inherit;text-decoration:none}a:hover{color:inherit}button{font:inherit;c
 <div id="menu" hidden>
 <div class="menu" style="position: fixed; top: 0; left: 0; right: 0; z-index: 50; background: #000; color: #fff; padding: 28px clamp(20px, 3vw, 40px) 48px; display: flex; flex-direction: column; gap: 40px; box-shadow: 0 30px 60px rgba(0,0,0,.35)">
 <div style="display: flex; justify-content: space-between; align-items: center">
-<a href="#inicio" data-close aria-label="Studio Trila, início"><img src="assets/logo/logo-h-white.svg" alt="Studio Trila" style="height: 24px; display: block"></a>
+<a href="#inicio" data-close aria-label="Studio Trila, início"><img src="assets/logo/symbol-white.svg" alt="Studio Trila" style="height: 20px; display: block"></a>
 <button type="button" data-close class="lnk" style="font-size: 14px; font-weight: 500; letter-spacing: 0.06em; display: flex; gap: 10px; align-items: center; min-height: 44px">FECHAR <span style="font-size: 22px; font-weight: 300; transform: rotate(45deg); display: inline-block">+</span></button>
 </div>
 <nav aria-label="Menu principal" style="display: flex; flex-direction: column; align-items: center; gap: 2px">
@@ -56,24 +56,24 @@ a{color:inherit;text-decoration:none}a:hover{color:inherit}button{font:inherit;c
 </div>
 </div>
 
-<section id="inicio" class="hero" style="position: relative; height: 880px; background: #000; overflow: hidden; color: #fff">
+<section id="inicio" class="hero" style="position: relative; height: 100vh; height: 100svh; min-height: 560px; background: #000; overflow: hidden; color: #fff">
 <img src="assets/img/hero.jpg" alt="Escada em concreto com luz e sombra" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0.9">
 <div style="position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0,0,0,.45) 0%, rgba(0,0,0,0) 26%, rgba(0,0,0,0) 62%, rgba(0,0,0,.6) 100%)"></div>
 <header style="position: absolute; top: 0; left: 0; right: 0; z-index: 5; display: flex; justify-content: space-between; align-items: center; padding: 28px clamp(20px, 3vw, 40px)">
-<a href="#inicio" aria-label="Studio Trila, início"><img src="assets/logo/logo-h-white.svg" alt="Studio Trila" style="height: 24px; display: block"></a>
+<a href="#inicio" aria-label="Studio Trila, início"><img src="assets/logo/symbol-white.svg" alt="Studio Trila" style="height: 20px; display: block"></a>
 <button type="button" id="menuBtn" aria-expanded="false" aria-controls="menu" class="lnk" style="font-size: 14px; font-weight: 500; letter-spacing: 0.06em; color: #fff; display: flex; gap: 10px; align-items: center; min-height: 44px">MENU <span style="font-size: 22px; font-weight: 300">+</span></button>
 </header>
 <div class="col-m" style="position: absolute; left: clamp(20px, 3vw, 40px); right: clamp(20px, 3vw, 40px); top: 50%; transform: translateY(-50%); display: flex; justify-content: space-between; align-items: flex-end; gap: 24px">
 <h1 class="rise" style="margin: 0; line-height: 0">
-<img src="assets/logo/logo-h-white.svg" alt="Studio Trila" style="width: clamp(280px, 50vw, 740px); display: block">
+<img src="assets/logo/logo-h-white.svg" alt="Studio Trila" style="width: min(50vw, 95vh, 740px); min-width: 260px; display: block">
 </h1>
-<div class="rise2" style="display: flex; gap: 22px; font-size: 13px; font-weight: 500; letter-spacing: 0.06em; padding-bottom: 6px">
+<div class="rise2" style="display: flex; flex-wrap: wrap; white-space: nowrap; gap: 8px 22px; font-size: 13px; font-weight: 500; letter-spacing: 0.06em; padding-bottom: 6px">
 <span>ARQUITETURA E INTERIORES</span><span style="color: rgba(255,255,255,.45)">//</span><span>CURITIBA, PR</span>
 </div>
 </div>
 <div class="col-m" style="position: absolute; left: clamp(20px, 3vw, 40px); right: clamp(20px, 3vw, 40px); bottom: 36px; display: flex; justify-content: space-between; align-items: flex-end; gap: 24px">
 <p class="rise2" style="margin: 0; max-width: 380px; font-size: 16px; line-height: 1.45; color: rgba(255,255,255,.88)">Do traço que atravessa o papel, ao espaço que emociona. Arquitetura e interiores autorais para quem quer viver a própria identidade.</p>
-<a href="#projetos" class="lnk rise2" style="display: flex; gap: 12px; align-items: center; font-size: 13px; font-weight: 500; letter-spacing: 0.06em; padding-bottom: 8px; border-bottom: 1px solid #fff">VER PROJETOS <span aria-hidden="true">↓</span></a>
+<a href="#projetos" class="lnk rise2" style="margin-right: 76px; display: flex; gap: 12px; align-items: center; font-size: 13px; font-weight: 500; letter-spacing: 0.06em; padding-bottom: 8px; border-bottom: 1px solid #fff">VER PROJETOS <span aria-hidden="true">↓</span></a>
 </div>
 </section>
 
